@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Berani Beda Sendiri</title>
+
+    <style>
+        body {
+            margin:0;
+            font-family:Arial, sans-serif;
+            color:white;
+            background: radial-gradient(circle at top, #1a1a1a, #000000 70%);
+            
+            font-size:18px; /* 🔥 semua teks jadi lebih besar */
+        }
+
+        h1 {
+            font-size:32px; /* judul lebih besar */
+        }
+
+        .nav {
+            background: rgba(0,0,0,0.9);
+            padding:15px;
+            text-align:center;
+        }
+
+        .nav a {
+            color:white;
+            margin:15px;
+            text-decoration:none;
+            cursor:pointer;
+            font-size:18px;
+        }
+
+        .nav a:hover {
+            color:#00ffff;
+        }
+
+        .dropdown {
+            display:inline-block;
+            position:relative;
+        }
+
+        .dropdown-content {
+            display:none;
+            position:absolute;
+            background:#111;
+        }
+
+        .dropdown-content a {
+            display:block;
+            padding:10px;
+            font-size:16px;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display:block;
+        }
+
+        .content {
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:85vh;
+        }
+
+        .box {
+            text-align:center;
+            max-width:600px;
+            background: rgba(255, 255, 255, 0.15);
+            padding:30px;
+            border-radius:12px;
+            backdrop-filter: blur(8px);
+        }
+
+        .section {
+            display:none;
+        }
+
+        .active {
+            display:block;
+        }
+
+        .profil-card {
+            margin-top:15px;
+            padding:15px;
+            background: rgba(0,0,0,0.4);
+            border-radius:10px;
+        }
+    </style>
+
+    <script>
+        function tampilkan(menu) {
+            let sections = document.querySelectorAll(".section");
+            sections.forEach(s => s.classList.remove("active"));
+            document.getElementById(menu).classList.add("active");
+        }
+    </script>
+</head>
+
+<body>
+
+<div class="nav">
+    <a onclick="tampilkan('home')">Home</a>
+
+    <div class="dropdown">
+        <a>Profil ▼</a>
+        <div class="dropdown-content">
+            <a onclick="tampilkan('profil')">Tentang</a>
+            <a onclick="tampilkan('visi')">Visi Misi</a>
+        </div>
+    </div>
+
+    <a onclick="tampilkan('kontak')">Kontak</a>
+</div>
+
+<div class="content">
+    <div class="box">
+
+        <div id="home" class="section active">
+            <h1>Berani Beda Sendiri</h1>
+            <p>
+                🚀 Jangan takut jadi berbeda.<br>
+                💡 Ide unik adalah kekuatanmu.<br>
+                🌍 Dunia butuh orang yang berani tampil beda.<br>
+                🔥 Jadi diri sendiri itu keren.<br>
+                ⚡ Berani beda, berani sukses.
+            </p>
+        </div>
+
+        <div id="profil" class="section">
+            <h1>Profil</h1>
+            <p>
+                Ini adalah profil singkat tentang diri saya 😎
+            </p>
+
+            <div class="profil-card">
+                <p><b>Nama:</b> Muhammad Zakky Mulia Zein</p>
+                <p><b>Kelas:</b> X RPL</p>
+                <p><b>Sekolah:</b> Muhammadiyah 4 Yogyakarta</p>
+                <p><b>Status:</b> Pelajar & Calon Developer 💻</p>
+                <p><b>Moto:</b> "Berani beda, itu kekuatan!" 🔥</p>
+            </div>
+        </div>
+
+        <div id="visi" class="section">
+            <h1>Visi & Misi</h1>
+            <p>
+                <b>Visi:</b><br>
+                Menjadi pribadi yang kreatif dan berani tampil beda ⚡<br><br>
+
+                <b>Misi:</b><br>
+                • Mengembangkan skill coding 💻<br>
+                • Berani mencoba hal baru 🚀<br>
+                • Menjadi versi terbaik dari diri sendiri 🔥<br>
+                • Membuktikan bahwa beda itu keren 😎
+            </p>
+        </div>
+
+        <div id="kontak" class="section">
+            <h1>Kontak</h1>
+            <p>
+                Mau kenalan? 🔥<br><br>
+                📧 Email: contoh@email.com<br>
+                📱 WhatsApp: 08xxxxxxxxxx<br>
+                📍 Yogyakarta
+            </p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
